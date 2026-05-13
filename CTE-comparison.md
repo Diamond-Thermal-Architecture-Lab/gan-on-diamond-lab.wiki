@@ -132,7 +132,6 @@ Large mismatch causes:
 | Epoxy                   |        40 ~ 80 |
 | Silicone TIMs           |       30 ~ 300 |
 
-Values vary with temperature and crystal orientation. ([[集成微制造实验室](https://cleanroom.byu.edu/cte_materials?utm_source=chatgpt.com)][1])
 
 ---
 
@@ -257,7 +256,7 @@ Typical values:
 | GaN      |      3.2 ~ 5.6 |
 | Silicon  |            2.6 |
 
-Large mismatch contributes to wafer bow and stress formation. ([[arXiv](https://arxiv.org/abs/2102.09664?utm_source=chatgpt.com)][2])
+Large mismatch contributes to wafer bow and stress formation. ([[arXiv](https://arxiv.org/abs/2102.09664?utm_source)][2])
 
 ---
 
@@ -293,7 +292,7 @@ Typical composite target:
 | Thermal conductivity | 400 ~ 800 W/m·K |
 | CTE                  |    5 ~ 10 ppm/K |
 
-These values better match semiconductor materials. ([[MDPI](https://www.mdpi.com/1996-1944/2/4/2467?utm_source=chatgpt.com)][3])
+These values better match semiconductor materials. ([[MDPI](https://www.mdpi.com/1996-1944/2/4/2467?utm_source)][3])
 
 ---
 
@@ -423,7 +422,7 @@ electrical insulation
 high thermal stability
 ```
 
-([[摩根陶瓷](https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source=chatgpt.com)][4])
+([(https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source)][4])
 
 ---
 
@@ -673,15 +672,15 @@ of CTE and thermal conductivity
 
 ## Scientific References
 
-1. [[BYU Cleanroom — Coefficient of Thermal Expansion Tables](https://cleanroom.byu.edu/cte_materials?utm_source=chatgpt.com)](https://cleanroom.byu.edu/cte_materials?utm_source=chatgpt.com) ([(https://cleanroom.byu.edu/cte_materials?utm_source=chatgpt.com)][1])
+1. [[BYU Cleanroom — Coefficient of Thermal Expansion Tables](https://cleanroom.byu.edu/cte_materials?utm_source)](https://cleanroom.byu.edu/cte_materials?utm_source) ([(https://cleanroom.byu.edu/cte_materials?utm_source)][1])
 
-2. [[Morgan Technical Ceramics — Thermal Expansion of Ceramics](https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source=chatgpt.com)](https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source=chatgpt.com) ([(https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source=chatgpt.com)][4])
+2. [[Morgan Technical Ceramics — Thermal Expansion of Ceramics](https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source)](https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source) ([(https://www.morgantechnicalceramics.com/en-gb/ceramics-101/thermal-properties-of-ceramics/coefficient-of-thermal-expansion/?utm_source)][4])
 
-3. [[MDPI — Thermal Conductivity of Diamond Composites](https://www.mdpi.com/1996-1944/2/4/2467?utm_source=chatgpt.com)](https://www.mdpi.com/1996-1944/2/4/2467?utm_source=chatgpt.com) ([[MDPI](https://www.mdpi.com/1996-1944/2/4/2467?utm_source=chatgpt.com)][3])
+3. [[MDPI — Thermal Conductivity of Diamond Composites](https://www.mdpi.com/1996-1944/2/4/2467?utm_source)](https://www.mdpi.com/1996-1944/2/4/2467?utm_source) ([[MDPI](https://www.mdpi.com/1996-1944/2/4/2467?utm_source)][3])
 
-4. [[Engineering Toolbox — Linear Expansion Coefficients](https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html?utm_source=chatgpt.com)](https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html?utm_source=chatgpt.com) ([(https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html?utm_source=chatgpt.com)][5])
+4. [[Engineering Toolbox — Linear Expansion Coefficients](https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html?utm_source)](https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html?utm_source) ([(https://www.engineeringtoolbox.com/linear-expansion-coefficients-d_95.html?utm_source)][5])
 
-5. [[arXiv — Thermal Stress Modelling of Diamond on GaN/III-Nitride Membranes](https://arxiv.org/abs/2102.09664?utm_source=chatgpt.com)](https://arxiv.org/abs/2102.09664?utm_source=chatgpt.com) ([[arXiv](https://arxiv.org/abs/2102.09664?utm_source=chatgpt.com)][2])
+5. [[arXiv — Thermal Stress Modelling of Diamond on GaN/III-Nitride Membranes](https://arxiv.org/abs/2102.09664?utm_source)](https://arxiv.org/abs/2102.09664?utm_source) ([[arXiv](https://arxiv.org/abs/2102.09664?utm_source)][2])
 
-6. [[American Elements — Thermal Expansion Coefficient Database](https://americanelements.com/thermal-expansion-coe.html?utm_source=chatgpt.com)](https://americanelements.com/thermal-expansion-coe.html?utm_source=chatgpt.com) ([(https://americanelements.com/thermal-expansion-coe.html?utm_source=chatgpt.com)][6])
+6. [[American Elements — Thermal Expansion Coefficient Database](https://americanelements.com/thermal-expansion-coe.html?utm_source)](https://americanelements.com/thermal-expansion-coe.html?utm_source) ([(https://americanelements.com/thermal-expansion-coe.html?utm_source)][6])
 
