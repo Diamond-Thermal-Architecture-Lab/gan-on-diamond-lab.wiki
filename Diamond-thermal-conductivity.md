@@ -1,62 +1,3 @@
-</p></li></ul><hr><h1>Diamond Thermal Conductivity</h1><h2>Overview</h2><p>Diamond possesses the highest known room-temperature thermal conductivity among bulk materials.<br>Its thermal transport is dominated by lattice vibrations (phonons) rather than free electrons, which fundamentally distinguishes it from metals such as copper or silver.</p><p>This exceptional thermal conductivity makes diamond an important material for:</p><ul><li><p>GaN RF devices</p></li><li><p>Power electronics</p></li><li><p>Laser diode submounts</p></li><li><p>AI accelerator thermal management</p></li><li><p>High-power optical modules</p></li><li><p>Advanced semiconductor packaging</p></li><li><p>Heat spreaders</p></li><li><p>Quantum devices</p></li></ul><p>Natural single-crystal diamond can achieve thermal conductivity values above:</p><pre><code class="language-text">2200 W/m·K
-</code></pre><p>Isotopically enriched synthetic diamond may theoretically exceed:</p><pre><code class="language-text">4000 W/m·K
-</code></pre><p>under optimized conditions. (<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.47.14850?utm_source=chatgpt.com" title="Thermal conductivity of diamond between 170 and 1200 K and the isotope effect | Phys. Rev. B">APS Journals</a>)</p><hr><h1>Fundamental Heat Conduction Mechanism</h1><h2>Why Diamond Conducts Heat So Efficiently</h2><p>Unlike metals:</p><pre><code class="language-text">Metals:
-Heat conduction -&gt; electrons
-
-Diamond:
-Heat conduction -&gt; phonons
-</code></pre><p>Diamond exhibits:</p><ul><li><p>Extremely strong covalent sp3 bonding</p></li><li><p>Very high Debye temperature</p></li><li><p>Very low phonon scattering</p></li><li><p>Low atomic mass</p></li><li><p>High sound velocity</p></li><li><p>Low thermal expansion coefficient</p></li></ul><p>Together these properties allow phonons to propagate with minimal resistance.</p><hr><h1>Thermal Conductivity Equation</h1><h2>Fourier Heat Conduction Law</h2><pre><code class="language-text">q = -k * A * (dT/dx)
-</code></pre><p>Where:</p>
-Parameter | Description | Unit
--- | -- | --
-q | Heat flow rate | W
-k | Thermal conductivity | W/m·K
-A | Cross-sectional area | m²
-dT/dx | Temperature gradient | K/m
-
-<hr><h1>Future Directions</h1><h2>Emerging Research Areas</h2><ul><li><p>Isotope-engineered diamond</p></li><li><p>Nano-structured diamond interfaces</p></li><li><p>GaN direct diamond growth</p></li><li><p>Low-temperature diamond deposition</p></li><li><p>Diamond interposers</p></li><li><p>Diamond chiplets</p></li><li><p>Diamond microfluidic cooling</p></li></ul><hr><h1>Key Engineering Conclusions</h1><h2>Important Design Principles</h2><h3>1. Bulk conductivity alone is insufficient</h3><p>Real package performance depends on:</p><pre><code class="language-text">Bulk conductivity
-+ interface resistance
-+ surface roughness
-+ bonding quality
-</code></pre><hr><h3>2. Grain size strongly matters</h3><p>Larger grains:</p><pre><code class="language-text">-&gt; lower grain boundary scattering
--&gt; higher thermal conductivity
-</code></pre><hr><h3>3. Isotopic purity matters</h3><p>Higher Carbon-12 purity:</p><pre><code class="language-text">-&gt; lower phonon scattering
--&gt; higher conductivity
-</code></pre><hr><h3>4. Interface engineering is critical</h3><p>For advanced semiconductor packages:</p><pre><code class="language-text">Interface resistance
-can dominate total thermal resistance
-</code></pre><hr><h1>References</h1><h2>Scientific References</h2><ol><li><p>Graebner et al., "Large anisotropic thermal conductivity in synthetic diamond films", Nature (1992) (<a href="https://www.nature.com/articles/359401a0?utm_source=chatgpt.com" title="Large anisotropic thermal conductivity in synthetic diamond films | Nature">Nature</a>)</p></li><li><p>Olson et al., "Thermal conductivity of diamond between 170 and 1200 K and the isotope effect", Physical Review B (1993) (<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.47.14850?utm_source=chatgpt.com" title="Thermal conductivity of diamond between 170 and 1200 K and the isotope effect | Phys. Rev. B">APS Journals</a>)</p></li><li><p>Diamond Materials GmbH — Thermal Properties of CVD Diamond (<a href="https://www.diamond-materials.com/en/cvd-diamond/thermal/?utm_source=chatgpt.com" title="Thermal Properties of CVD Diamond – Diamond Materials">Diamond Materials</a>)</p></li><li><p>Inyushkin et al., "Isotope Effect in Thermal Conductivity of Polycrystalline CVD-Diamond" (2021) (<a href="https://www.mdpi.com/2073-4352/11/4/322/xml?utm_source=chatgpt.com" title="Isotope Effect in Thermal Conductivity of Polycrystalline CVD-Diamond: Experiment and Theory">MDPI</a>)</p></li><li><p>Sparavigna, "Influence of isotope scattering on thermal conductivity of diamond" (2002) (<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.65.064305?utm_source=chatgpt.com" title="Influence of isotope scattering on the thermal conductivity of diamond | Phys. Rev. B">APS Journals</a>)</p></li></ol><hr><h1>Related Wiki Pages</h1><pre><code class="language-text">- Thermal Resistance
-- Diamond Heat Spreader
-- GaN-on-Diamond
-- Thermal Interface Materials
-- CVD Diamond Growth
-- Diamond Metallization
-- Thermal Simulation
-- RF Device Cooling
-- AI Chip Thermal Management
-</code></pre><hr><h1>GitHub Wiki Suggested Structure</h1><pre><code class="language-text">Wiki/
-├── Diamond-Thermal-Conductivity.md
-├── Thermal-Resistance.md
-├── Diamond-Heat-Spreader.md
-├── GaN-on-Diamond.md
-├── Thermal-Interface-Materials.md
-├── Diamond-Metallization.md
-├── Thermal-Simulation.md
-└── AI-Chip-Thermal-Management.md
-</code></pre></body></html><!--EndFragment-->
-</body>
-</html># GitHub Wiki Tutorial — Diamond Thermal Conductivity
-
-下面是一个可以**直接复制粘贴到 GitHub Wiki** 的最终版本。
-格式已经针对 GitHub Markdown 做了优化：
-
-* 公式：全部使用 ASCII Engineering Formula
-* 参数：全部使用 Markdown Table
-* 结构图：全部使用 Mermaid
-* 章节：适合 GitHub Wiki 导航
-* 风格：偏工程技术文档（适合 thermal architect / semiconductor / GaN-on-diamond 项目）
-
----
-
 # Diamond Thermal Conductivity
 
 ## Overview
@@ -1167,36 +1108,6 @@ can dominate total thermal resistance
 
 5. Sparavigna, "Influence of isotope scattering on thermal conductivity of diamond" (2002) ([[APS Journals](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.65.064305?utm_source=chatgpt.com)][6])
 
----
-
-# Related Wiki Pages
-
-```text
-- Thermal Resistance
-- Diamond Heat Spreader
-- GaN-on-Diamond
-- Thermal Interface Materials
-- CVD Diamond Growth
-- Diamond Metallization
-- Thermal Simulation
-- RF Device Cooling
-- AI Chip Thermal Management
-```
-
----
-
-# GitHub Wiki Suggested Structure
-
-```text
-Wiki/
-├── Diamond-Thermal-Conductivity.md
-├── Thermal-Resistance.md
-├── Diamond-Heat-Spreader.md
-├── GaN-on-Diamond.md
-├── Thermal-Interface-Materials.md
-├── Diamond-Metallization.md
-├── Thermal-Simulation.md
-└── AI-Chip-Thermal-Management.md
 ```
 
 [1]: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.47.14850?utm_source=chatgpt.com "Thermal conductivity of diamond between 170 and 1200 K and the isotope effect | Phys. Rev. B"
