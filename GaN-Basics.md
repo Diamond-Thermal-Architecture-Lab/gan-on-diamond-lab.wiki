@@ -70,7 +70,7 @@ Modern GaN devices may exceed:
 
 - 100 W/cm²
 - 500 W/cm²
-- >1000 W/cm² localized hotspots
+- more than 1000 W/cm² localized hotspots
 
 This creates major thermal management challenges.
 
