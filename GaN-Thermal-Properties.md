@@ -1,58 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>GaN Thermal Properties</h1><h2>Overview</h2><p>Gallium Nitride (GaN) is a wide-bandgap semiconductor widely used in:</p><ul><li><p>RF power amplifiers</p></li><li><p>Power electronics</p></li><li><p>Fast chargers</p></li><li><p>Electric vehicles (EV)</p></li><li><p>Satellite communication</p></li><li><p>Radar systems</p></li><li><p>Optical communication</p></li><li><p>AI power delivery systems</p></li></ul><p>GaN combines:</p><ul><li><p>High breakdown voltage</p></li><li><p>High electron mobility</p></li><li><p>High switching frequency</p></li><li><p>Relatively high thermal conductivity</p></li><li><p>High temperature stability</p></li></ul><p>Compared with silicon, GaN devices can operate at:</p><pre><code class="language-text">Higher power density
-Higher frequency
-Higher junction temperature
-</code></pre><p>However, thermal management remains one of the primary limitations of GaN device performance.</p><hr><h1>Crystal Structure</h1><h2>Wurtzite GaN</h2><p>Most practical GaN devices use:</p><pre><code class="language-text">Hexagonal Wurtzite Structure
-</code></pre><p>Crystal structure characteristics strongly influence:</p><ul><li><p>Thermal conductivity</p></li><li><p>Thermal expansion</p></li><li><p>Phonon transport</p></li><li><p>Thermal anisotropy</p></li></ul><hr><h1>Basic Thermal Parameters</h1><h2>Room Temperature Thermal Properties</h2>
-Property | Typical Value | Unit
--- | -- | --
-Thermal conductivity | 130 ~ 230 | W/m·K
-High-quality bulk GaN | ~210 | W/m·K
-Thermal diffusivity | ~0.43 | cm²/s
-Specific heat capacity | ~0.49 | J/g·K
-Density | ~6.15 | g/cm³
-Debye temperature | ~600 | K
-Melting temperature | ~2500 | °C
-Thermal expansion coefficient (a-axis) | ~5.59e-6 | 1/K
-Thermal expansion coefficient (c-axis) | ~3.17e-6 | 1/K
-
-<hr><h1>AI and Datacenter Applications</h1><p>GaN is increasingly used in:</p><ul><li><p>AI server power supplies</p></li><li><p>High-density VRMs</p></li><li><p>Optical transceivers</p></li><li><p>High-frequency converters</p></li></ul><p>Advantages:</p><pre><code class="language-text">Higher frequency
--&gt; smaller magnetics
--&gt; higher power density
--&gt; increased thermal challenge
-</code></pre><hr><h1>Key Engineering Conclusions</h1><h2>Important Design Principles</h2><h3>1. GaN thermal conductivity is good but not sufficient</h3><pre><code class="language-text">GaN thermal conductivity
-&lt;&lt; Diamond thermal conductivity
-</code></pre><p>Therefore advanced cooling structures are required for:</p><ul><li><p>RF systems</p></li><li><p>AI systems</p></li><li><p>EV power modules</p></li></ul><hr><h3>2. Interface engineering is critical</h3><pre><code class="language-text">Low interface resistance
-is often more important
-than bulk conductivity
-</code></pre><hr><h3>3. Defect density matters significantly</h3><pre><code class="language-text">Lower dislocation density
--&gt; higher thermal conductivity
-</code></pre><hr><h3>4. Thin films conduct heat worse than bulk crystals</h3><pre><code class="language-text">Boundary scattering
-reduces thin-film conductivity
-</code></pre><hr><h1>References</h1><h2>Scientific References</h2><ol><li><p>Thermal conductivity of bulk GaN single crystals — Physica B (2003) (<a href="https://www.sciencedirect.com/science/article/pii/S0921452602022755?utm_source=chatgpt.com" title="Thermal conductivity of bulk GaN single crystals - ScienceDirect">科学直接</a>)</p></li><li><p>Thermal conductivity of GaN, GaN71, and SiC from 150 K to 850 K (<a href="https://experts.illinois.edu/en/publications/thermal-conductivity-of-gan-gan-71-and-sic-from-150-k-to-850-k/?utm_source=chatgpt.com" title="Thermal conductivity of GaN, GaN 71, and SiC from 150 K to 850 K - Illinois Experts">Illinois Experts</a>)</p></li><li><p>Experimental and first-principles study of thermal conductivity in GaN (2026) (<a href="https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com" title="Experimental and First-Principles study of Thermal Conductivity in GaN - ScienceDirect">科学直接</a>)</p></li><li><p>NSM Archive — GaN Thermal Properties (<a href="https://www.ioffe.ru/SVA/NSM/Semicond/GaN/thermal.html?utm_source=chatgpt.com" title="NSM Archive - Gallium Nitride (GaN) - Thermal properties">Ioffe Institute</a>)</p></li><li><p>Size dictated thermal conductivity of GaN (<a href="https://www.sandia.gov/research/publications/details/size-dictated-thermal-conductivity-of-gan-2016-09-07/?utm_source=chatgpt.com" title="Size dictated thermal conductivity of GaN – Publications – Research">Sandia National Laboratories</a>)</p></li><li><p>Thermal conductivity of GaN — Diamond and Related Materials (<a href="https://www.sciencedirect.com/science/article/abs/pii/S0925963506001105?utm_source=chatgpt.com" title="Thermal conductivity of GaN - ScienceDirect">科学直接</a>)</p></li><li><p>First-principles study of AlN/GaN thermal conductivity (<a href="https://arxiv.org/abs/1910.05440?utm_source=chatgpt.com" title="Thermal conductivity of AlN, GaN, and Al$_x$Ga$_{1-x}$N alloys as a function of composition, temperature, crystallographic direction, and isotope disorder from first principles">arXiv</a>)</p></li></ol><hr><h1>Related Wiki Pages</h1><pre><code class="language-text">- Diamond Thermal Conductivity
-- Thermal Resistance
-- GaN-on-Diamond
-- GaN HEMT Thermal Management
-- Thermal Interface Materials
-- Semiconductor Heat Transfer
-- RF Power Thermal Design
-- EV Power Electronics Cooling
-- AI Server Thermal Architecture
-</code></pre><hr><h1>GitHub Wiki Suggested Structure</h1><pre><code class="language-text">Wiki/
-├── GaN-Thermal-Properties.md
-├── Diamond-Thermal-Conductivity.md
-├── Thermal-Resistance.md
-├── GaN-on-Diamond.md
-├── Thermal-Interface-Materials.md
-├── GaN-HEMT-Thermal-Management.md
-├── Semiconductor-Heat-Transfer.md
-├── RF-Power-Thermal-Design.md
-└── AI-Server-Thermal-Architecture.md
-</code></pre></body></html><!--EndFragment-->
-</body>
-</html># GaN Thermal Properties
-
 ## Overview
 
 Gallium Nitride (GaN) is a wide-bandgap semiconductor widely used in:
@@ -210,7 +155,7 @@ Experimental studies report:
 k(T) ~ T^(-1.02)
 ```
 
-for high-quality undoped GaN. ([[科学直接](https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com)][2])
+for high-quality undoped GaN. ([(https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com)][2])
 
 ---
 
@@ -410,7 +355,7 @@ Higher defect density:
 -> lower thermal conductivity
 ```
 
-([[科学直接](https://www.sciencedirect.com/science/article/abs/pii/S0925963506001105?utm_source=chatgpt.com)][4])
+([(https://www.sciencedirect.com/science/article/abs/pii/S0925963506001105?utm_source=chatgpt.com)][4])
 
 ---
 
@@ -434,7 +379,7 @@ Fe impurities
 -> reduced thermal conductivity
 ```
 
-([[科学直接](https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com)][2])
+([(https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com)][2])
 
 ---
 
@@ -693,52 +638,22 @@ reduces thin-film conductivity
 
 ## Scientific References
 
-1. Thermal conductivity of bulk GaN single crystals — Physica B (2003) ([[科学直接](https://www.sciencedirect.com/science/article/pii/S0921452602022755?utm_source=chatgpt.com)][6])
+1. Thermal conductivity of bulk GaN single crystals — Physica B (2003) ([(https://www.sciencedirect.com/science/article/pii/S0921452602022755?utm_source=chatgpt.com)][6])
 
 2. Thermal conductivity of GaN, GaN71, and SiC from 150 K to 850 K ([[Illinois Experts](https://experts.illinois.edu/en/publications/thermal-conductivity-of-gan-gan-71-and-sic-from-150-k-to-850-k/?utm_source=chatgpt.com)][3])
 
-3. Experimental and first-principles study of thermal conductivity in GaN (2026) ([[科学直接](https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com)][2])
+3. Experimental and first-principles study of thermal conductivity in GaN (2026) ((https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com)][2])
 
 4. NSM Archive — GaN Thermal Properties ([[Ioffe Institute](https://www.ioffe.ru/SVA/NSM/Semicond/GaN/thermal.html?utm_source=chatgpt.com)][1])
 
 5. Size dictated thermal conductivity of GaN ([[Sandia National Laboratories](https://www.sandia.gov/research/publications/details/size-dictated-thermal-conductivity-of-gan-2016-09-07/?utm_source=chatgpt.com)][5])
 
-6. Thermal conductivity of GaN — Diamond and Related Materials ([[科学直接](https://www.sciencedirect.com/science/article/abs/pii/S0925963506001105?utm_source=chatgpt.com)][4])
+6. Thermal conductivity of GaN — Diamond and Related Materials ([(https://www.sciencedirect.com/science/article/abs/pii/S0925963506001105?utm_source=chatgpt.com)][4])
 
 7. First-principles study of AlN/GaN thermal conductivity ([[arXiv](https://arxiv.org/abs/1910.05440?utm_source=chatgpt.com)][7])
 
 ---
 
-# Related Wiki Pages
-
-```text
-- Diamond Thermal Conductivity
-- Thermal Resistance
-- GaN-on-Diamond
-- GaN HEMT Thermal Management
-- Thermal Interface Materials
-- Semiconductor Heat Transfer
-- RF Power Thermal Design
-- EV Power Electronics Cooling
-- AI Server Thermal Architecture
-```
-
----
-
-# GitHub Wiki Suggested Structure
-
-```text
-Wiki/
-├── GaN-Thermal-Properties.md
-├── Diamond-Thermal-Conductivity.md
-├── Thermal-Resistance.md
-├── GaN-on-Diamond.md
-├── Thermal-Interface-Materials.md
-├── GaN-HEMT-Thermal-Management.md
-├── Semiconductor-Heat-Transfer.md
-├── RF-Power-Thermal-Design.md
-└── AI-Server-Thermal-Architecture.md
-```
 
 [1]: https://www.ioffe.ru/SVA/NSM/Semicond/GaN/thermal.html?utm_source=chatgpt.com "NSM Archive - Gallium Nitride (GaN) - Thermal properties"
 [2]: https://www.sciencedirect.com/science/article/pii/S0921452626001304?utm_source=chatgpt.com "Experimental and First-Principles study of Thermal Conductivity in GaN - ScienceDirect"
