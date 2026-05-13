@@ -724,9 +724,9 @@ Thermal cycling
 
 4. ASM Handbook — Surface Engineering and Thin Films
 
-5. Kim et al., "Metallization Systems for Wide Bandgap Semiconductors" ([[ieeexplore.ieee.org](https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=GaN%20metallization%20systems&utm_source=chatgpt.com)](https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=GaN%20metallization%20systems&utm_source=chatgpt.com))
+5. Kim et al., "Metallization Systems for Wide Bandgap Semiconductors" ([[ieeexplore.ieee.org](https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=GaN%20metallization%20systems&utm_source](https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=GaN%20metallization%20systems&utm_source)
 
-6. Diamond metallization review papers ([[sciencedirect.com](https://www.sciencedirect.com/search?qs=diamond%20metallization&utm_source=chatgpt.com)](https://www.sciencedirect.com/search?qs=diamond%20metallization&utm_source=chatgpt.com))
+6. Diamond metallization review papers ([[sciencedirect.com](https://www.sciencedirect.com/search?qs=diamond%20metallization&utm_source](https://www.sciencedirect.com/search?qs=diamond%20metallization&utm_source)
 
-7. Advanced Packaging Metallization Technologies ([[semiengineering.com](https://semiengineering.com/?s=metallization&utm_source=chatgpt.com)](https://semiengineering.com/?s=metallization&utm_source=chatgpt.com))
+7. Advanced Packaging Metallization Technologies ([[semiengineering.com](https://semiengineering.com/?s=metallization&utm_source](https://semiengineering.com/?s=metallization&utm_source))
 
