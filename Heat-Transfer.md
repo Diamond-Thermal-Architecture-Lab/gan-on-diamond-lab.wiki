@@ -43,9 +43,9 @@ Heat flows through:
 
 # Fourier’s Law
 
-Heat conduction is governed by:
-
-:contentReference[oaicite:1]{index=1}
+```text
+q = -k × A × (dT/dx)
+```
 
 Where:
 
@@ -72,7 +72,19 @@ Examples:
 
 # Newton’s Cooling Law
 
-:contentReference[oaicite:2]{index=2}
+```text
+q = h × A × (Ts - Tf)
+```
+
+Where:
+
+| Symbol | Meaning |
+|---|---|
+| q | Heat flow |
+| h | Convective heat transfer coefficient |
+| A | Area |
+| Ts | Surface temperature |
+| Tf | Fluid temperature |
 
 ---
 
@@ -86,9 +98,17 @@ Most semiconductor thermal systems are dominated by conduction and convection.
 
 # Heat Flux
 
-Heat flux describes heat density.
+```text
+q'' = Q / A
+```
 
-:contentReference[oaicite:3]{index=3}
+Where:
+
+| Symbol | Meaning |
+|---|---|
+| q'' | Heat flux |
+| Q | Heat flow |
+| A | Area |
 
 Modern GaN and AI systems may exceed:
 
