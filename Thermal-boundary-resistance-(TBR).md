@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Thermal Boundary Resistance (TBR)</h1><h2>Overview</h2><p>Thermal Boundary Resistance (TBR), also known as:</p><pre><code class="language-text">Thermal Interface Resistance
+</h1><h2>Overview</h2><p>Thermal Boundary Resistance (TBR), also known as:</p><pre><code class="language-text">Thermal Interface Resistance
 Kapitza Resistance
 Interface Thermal Resistance
 </code></pre><p>describes the resistance to heat flow across the interface between two materials.</p><p>TBR is one of the most critical limitations in:</p><ul><li><p>GaN-on-diamond devices</p></li><li><p>AI accelerators</p></li><li><p>RF power amplifiers</p></li><li><p>Power electronics</p></li><li><p>Semiconductor packaging</p></li><li><p>TIM systems</p></li><li><p>3D integration</p></li><li><p>Chiplets</p></li><li><p>Heterogeneous integration</p></li></ul><p>In many advanced systems:</p><pre><code class="language-text">Interface resistance
@@ -58,26 +58,4 @@ all increase TBR
 </code></pre><hr><h3>4. GaN-on-diamond performance strongly depends on TBR</h3><pre><code class="language-text">Interface engineering
 is the central challenge
 of GaN-on-diamond systems
-</code></pre><hr><h1>References</h1><h2>Scientific References</h2><ol><li><p>Swartz and Pohl, "Thermal Boundary Resistance" — Reviews of Modern Physics<br><a href="https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.61.605">https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.61.605</a></p></li><li><p>Cahill et al., "Nanoscale Thermal Transport" — Journal of Applied Physics<br><a href="https://pubs.aip.org/aip/jap/article/93/2/793/106437/Nanoscale-thermal-transport">https://pubs.aip.org/aip/jap/article/93/2/793/106437/Nanoscale-thermal-transport</a></p></li><li><p>Hopkins, "Thermal Transport Across Solid Interfaces"<br><a href="https://www.annualreviews.org/doi/10.1146/annurev-heat-070115-123657">https://www.annualreviews.org/doi/10.1146/annurev-heat-070115-123657</a></p></li><li><p>Beechem et al., "Invited Article: Mapping Thermal Conductivity and Interface Resistance"<br><a href="https://pubs.aip.org/aip/rsi/article/87/6/061301/1023095">https://pubs.aip.org/aip/rsi/article/87/6/061301/1023095</a></p></li><li><p>Gaskins et al., "Anharmonic and Strain Effects on Thermal Boundary Conductance"<br><a href="https://www.nature.com/articles/s41598-018-24098-5">https://www.nature.com/articles/s41598-018-24098-5</a></p></li><li><p>Sood et al., "An Electro-Thermal Model for GaN-on-Diamond HEMTs"<br><a href="https://ieeexplore.ieee.org/document/7388988">https://ieeexplore.ieee.org/document/7388988</a></p></li><li><p>Losego et al., "Effects of Chemical Bonding on Heat Transport Across Interfaces"<br><a href="https://www.nature.com/articles/nmat3405">https://www.nature.com/articles/nmat3405</a></p></li></ol><hr><h1>Related Wiki Pages</h1><pre><code class="language-text">- Thermal Resistance
-- TIM Materials
-- Diamond Thermal Conductivity
-- GaN Thermal Properties
-- GaN-on-Diamond
-- Metallization Systems
-- Semiconductor Packaging
-- AI Thermal Architecture
-- Power Electronics Cooling
-</code></pre><hr><h1>GitHub Wiki Suggested Structure</h1><pre><code class="language-text">Wiki/
-├── Thermal-Boundary-Resistance.md
-├── Thermal-Resistance.md
-├── TIM-Materials.md
-├── Diamond-Thermal-Conductivity.md
-├── GaN-Thermal-Properties.md
-├── GaN-on-Diamond.md
-├── Metallization-Systems.md
-├── Semiconductor-Packaging.md
-├── AI-Thermal-Architecture.md
-└── Power-Electronics-Cooling.md
-</code></pre></body></html><!--EndFragment-->
-</body>
-</html>
+</code></pre><hr><h1>References</h1><h2>Scientific References</h2><ol><li><p>Swartz and Pohl, "Thermal Boundary Resistance" — Reviews of Modern Physics<br><a href="https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.61.605">https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.61.605</a></p></li><li><p>Cahill et al., "Nanoscale Thermal Transport" — Journal of Applied Physics<br><a href="https://pubs.aip.org/aip/jap/article/93/2/793/106437/Nanoscale-thermal-transport">https://pubs.aip.org/aip/jap/article/93/2/793/106437/Nanoscale-thermal-transport</a></p></li><li><p>Hopkins, "Thermal Transport Across Solid Interfaces"<br><a href="https://www.annualreviews.org/doi/10.1146/annurev-heat-070115-123657">https://www.annualreviews.org/doi/10.1146/annurev-heat-070115-123657</a></p></li><li><p>Beechem et al., "Invited Article: Mapping Thermal Conductivity and Interface Resistance"<br><a href="https://pubs.aip.org/aip/rsi/article/87/6/061301/1023095">https://pubs.aip.org/aip/rsi/article/87/6/061301/1023095</a></p></li><li><p>Gaskins et al., "Anharmonic and Strain Effects on Thermal Boundary Conductance"<br><a href="https://www.nature.com/articles/s41598-018-24098-5">https://www.nature.com/articles/s41598-018-24098-5</a></p></li><li><p>Sood et al., "An Electro-Thermal Model for GaN-on-Diamond HEMTs"<br><a href="https://ieeexplore.ieee.org/document/7388988">https://ieeexplore.ieee.org/document/7388988</a></p></li><li><p>Losego et al., "Effects of Chemical Bonding on Heat Transport Across Interfaces"<br><a href="https://www.nature.com/articles/nmat3405">https://www.nature.com/articles/nmat3405</a></p></li></ol>
