@@ -678,15 +678,15 @@ through thermal cycling
 
 1. ASTM D5470 Standard Test Method for Thermal Transmission Properties of TIMs
 
-2. Prasher, "Thermal Interface Materials: Historical Perspective, Status, and Future Directions" ([[ieeexplore.ieee.org](https://ieeexplore.ieee.org/document/4804812?utm_source=chatgpt.com)](https://ieeexplore.ieee.org/document/4804812?utm_source=chatgpt.com))
+2. Prasher, "Thermal Interface Materials: Historical Perspective, Status, and Future Directions" ([[ieeexplore.ieee.org](https://ieeexplore.ieee.org/document/4804812?utm_source](https://ieeexplore.ieee.org/document/4804812?utm_source))
 
-3. Gurrum et al., "Thermal Issues in Next-Generation Integrated Circuits" ([[ieeexplore.ieee.org](https://ieeexplore.ieee.org/document/1403740?utm_source=chatgpt.com)](https://ieeexplore.ieee.org/document/1403740?utm_source=chatgpt.com))
+3. Gurrum et al., "Thermal Issues in Next-Generation Integrated Circuits" ([[ieeexplore.ieee.org](https://ieeexplore.ieee.org/document/1403740?utm_source)](https://ieeexplore.ieee.org/document/1403740?utm_source))
 
-4. Shahil and Balandin, "Graphene-Multilayer Graphene Nanocomposites as Highly Efficient TIMs" ([[nanoletters.acs.org](https://pubs.acs.org/doi/10.1021/nl903906n?utm_source=chatgpt.com)](https://pubs.acs.org/doi/10.1021/nl903906n?utm_source=chatgpt.com))
+4. Shahil and Balandin, "Graphene-Multilayer Graphene Nanocomposites as Highly Efficient TIMs" ([[nanoletters.acs.org](https://pubs.acs.org/doi/10.1021/nl903906n?utm_source)](https://pubs.acs.org/doi/10.1021/nl903906n?utm_source))
 
-5. Bahrami et al., "Modeling Thermal Contact Resistance" ([[uwaterloo.ca](https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/files/tcr_review.pdf?utm_source=chatgpt.com)](https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/files/tcr_review.pdf?utm_source=chatgpt.com))
+5. Bahrami et al., "Modeling Thermal Contact Resistance" ([[uwaterloo.ca](https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/files/tcr_review.pdf?utm_source)](https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/files/tcr_review.pdf?utm_source))
 
-6. Advanced Thermal Solutions — TIM Fundamentals ([[qats.com](https://www.qats.com/cms/2015/09/22/introduction-to-thermal-interface-materials/?utm_source=chatgpt.com)](https://www.qats.com/cms/2015/09/22/introduction-to-thermal-interface-materials/?utm_source=chatgpt.com))
+6. Advanced Thermal Solutions — TIM Fundamentals ([[qats.com](https://www.qats.com/cms/2015/09/22/introduction-to-thermal-interface-materials/?utm_source)](https://www.qats.com/cms/2015/09/22/introduction-to-thermal-interface-materials/?utm_source))
 
-7. Electronics Cooling Magazine — TIM Technology Overview ([[electronics-cooling.com](https://www.electronics-cooling.com/?s=thermal+interface+materials&utm_source=chatgpt.com)](https://www.electronics-cooling.com/?s=thermal+interface+materials&utm_source=chatgpt.com))
+7. Electronics Cooling Magazine — TIM Technology Overview ([[electronics-cooling.com](https://www.electronics-cooling.com/?s=thermal+interface+materials&utm_sourc)](https://www.electronics-cooling.com/?s=thermal+interface+materials&utm_source))
 
